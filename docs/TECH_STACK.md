@@ -52,7 +52,7 @@ applications.
 | Server state | TanStack Query 5 |
 | Forms | TanStack Form 1 |
 | Tables | TanStack Table 9 |
-| Local state | Jotai 2 |
+| Local state | Jotai 3 |
 | URL state | nuqs 2 |
 | UI primitives | shadcn, Base UI, and Lucide icons |
 | Styling | Tailwind CSS 4 and `tw-animate-css` |
@@ -70,11 +70,11 @@ it from route files.
 
 ## Server Application
 
-`apps/server` is a NestJS 11 modular monolith using the current Express adapter.
+`apps/server` is a NestJS 12 modular monolith using the current Express adapter.
 
 | Concern | Technology |
 | --- | --- |
-| Framework | NestJS 11 |
+| Framework | NestJS 12 |
 | HTTP adapter | Express |
 | API style | REST |
 | Authentication | Better Auth 1 with NestJS integration and admin plugin |
@@ -83,8 +83,8 @@ it from route files.
 | Validation | Zod 4 and a NestJS validation pipe |
 | Configuration | Nest Config with Zod environment validation |
 | Email | Elastic Email integration |
-| Unit tests | Jest 30 with `ts-jest` |
-| E2E tests | Jest and Supertest |
+| Unit tests | Vitest 5 with `unplugin-swc` (decorator metadata) |
+| E2E tests | Vitest and Supertest |
 
 Better Auth, NestJS services, and the shared Prisma service use one Prisma
 client. Runtime database traffic uses `DATABASE_URL`; Prisma CLI operations use

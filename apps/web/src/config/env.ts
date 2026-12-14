@@ -3,7 +3,6 @@ import { z } from 'zod'
 const envSchema = z.object({
     VITE_APP_URL: z.url(),
     VITE_API_URL: z.url(),
-    VITE_ENCRYPTION_KEY: z.string(),
 })
 
 const parsed = envSchema.safeParse(import.meta.env)

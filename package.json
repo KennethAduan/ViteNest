@@ -12,11 +12,11 @@
     "prepare": "husky"
   },
   "devDependencies": {
-    "fallow": "^3.38.0",
+    "fallow": "^3.58.0",
     "husky": "^9.1.7",
-    "prettier": "^3.9.10",
-    "turbo": "^2.11.10",
-    "typescript": "5.9.2"
+    "prettier": "^3.10.3",
+    "turbo": "^2.11.14",
+    "typescript": "~6.0.3"
   },
   "packageManager": "pnpm@9.0.0",
   "engines": {

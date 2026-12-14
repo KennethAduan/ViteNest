@@ -1,3 +1,4 @@
+import { beforeEach, describe, expect, it, vi, type Mock } from 'vitest';
 import { Test, TestingModule } from '@nestjs/testing';
 import { NotFoundException } from '@nestjs/common';
 import { AuthService } from '@thallesp/nestjs-better-auth';
@@ -9,23 +10,23 @@ describe('UserService', () => {
   let prisma: {
     db: {
       user: {
-        findMany: jest.Mock;
-        findUnique: jest.Mock;
+        findMany: Mock;
+        findUnique: Mock;
       };
     };
   };
-  let authService: { api: { createUser: jest.Mock } };
+  let authService: { api: { createUser: Mock } };
 
   beforeEach(async () => {
     prisma = {
       db: {
         user: {
-          findMany: jest.fn(),
-          findUnique: jest.fn(),
+          findMany: vi.fn(),
+          findUnique: vi.fn(),
         },
       },
     };
-    authService = { api: { createUser: jest.fn() } };
+    authService = { api: { createUser: vi.fn() } };
 
     const module: TestingModule = await Test.createTestingModule({
       providers: [

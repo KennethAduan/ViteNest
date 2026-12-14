@@ -25,7 +25,7 @@ that migration.
 - `apps/web`: React 19 + Vite SPA, TanStack Router/Query/Table, shadcn/ui,
   Tailwind CSS 4, Better Auth client.
 - `apps/server`: NestJS modular monolith, Better Auth, Prisma, Neon PostgreSQL,
-  Zod validation, Jest.
+  Zod validation, Vitest.
 - `packages/contracts`: compiled public API schemas and types shared by web and
   server. It must not contain Prisma, NestJS services, repositories, or private
   authorization logic.

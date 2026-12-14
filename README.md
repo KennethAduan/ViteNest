@@ -20,7 +20,7 @@ Repository guidance is designed for both developers and coding agents:
 - `apps/web`: React 19, Vite, TanStack Router and Query, shadcn/ui, Tailwind CSS
   4, and the Better Auth client.
 - `apps/server`: NestJS using its current Express adapter, Better Auth, Prisma,
-  Neon PostgreSQL, Zod, and Jest.
+  Neon PostgreSQL, Zod, and Vitest.
 - `packages/contracts`: shared public API schemas and types.
 - Workspace tooling: pnpm 9 and Turborepo.
 
